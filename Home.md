@@ -5,10 +5,10 @@ Scrum主管：何彬华
 开发团队：叶伟杰，何彬华，罗捷奇，林有胜
 ## Short description of the app
 我们的APP是一个以游戏的形式来学习英语的一款软件（别踩错地鼠），是一款由打地鼠+英语单词或句子学习及拼写练习的一款综合性的游戏
-# Idea Proposal
+## Idea Proposal
 [idea proposal](http://pan.baidu.com/s/1hqCpZvu)
-# Product Backlog
-# Architecture &Design
+## Product Backlog
+## Architecture &Design
 [architecture &design](http://pan.baidu.com/s/1x9qiU)
-# Testing
+## Testing
 Process description
