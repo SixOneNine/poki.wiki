@@ -8,6 +8,7 @@ Scrum主管：何彬华
 ## Idea Proposal
 [idea proposal](http://pan.baidu.com/s/1hqCpZvu)
 ## Product Backlog
+[lsit](https://github.com/SixOneNine/poki/wiki/%E6%9E%84%E5%BB%BA%E5%88%9D%E5%A7%8B%E8%AE%BE%E6%83%B3)
 ## Architecture &Design
 [architecture &design](http://pan.baidu.com/s/1x9qiU)
 ## Testing
