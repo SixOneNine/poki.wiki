@@ -16,6 +16,10 @@ Scrum主管：何彬华
 ## Product Backlog
 [product backlog](http://pan.baidu.com/s/1ntlbIe1)
 
+## requirement validation
+
+(1)
+
 ## Sprint planning
 
 [sprint1](http://pan.baidu.com/s/1dDG0iOx)
